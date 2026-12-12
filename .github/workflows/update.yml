@@ -1,0 +1,36 @@
+name: Update direct list
+
+on:
+  schedule:
+    - cron: '23 1 * * *' # 09:23 Beijing time
+  workflow_dispatch:
+
+jobs:
+  update:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    concurrency:
+      group: update-direct-list
+      cancel-in-progress: false
+    env:
+      TOP_N: '500'
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+    steps:
+      # GitHub expression comparisons ignore case.
+      - run: test "$GITHUB_REF" = "refs/heads/$DEFAULT_BRANCH"
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 -B -m unittest -v test_update
+      - run: python3 -B update.py --top "$TOP_N" --output public/direct.list
+      - name: Commit only a changed list
+        run: |
+          test -s public/direct.list
+          git add -- public/direct.list
+          changed=$(git diff --cached --name-only -- public/direct.list)
+          test -n "$changed" || exit 0
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit --only -m 'Update direct list' -- public/direct.list
+          git push origin "HEAD:$GITHUB_REF"
