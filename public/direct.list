@@ -41,8 +41,8 @@ DOMAIN-SUFFIX,afternic.com
 DOMAIN-SUFFIX,nasa.gov
 DOMAIN-SUFFIX,globo.com
 DOMAIN-SUFFIX,plesk.com
-DOMAIN-SUFFIX,aliexpress.com
 DOMAIN-SUFFIX,arxiv.org
+DOMAIN-SUFFIX,aliexpress.com
 DOMAIN-SUFFIX,alibaba.com
 DOMAIN-SUFFIX,intel.com
 DOMAIN-SUFFIX,ietf.org
@@ -62,6 +62,7 @@ DOMAIN-SUFFIX,myhuaweicloud.com
 DOMAIN-SUFFIX,douyincdn.com
 DOMAIN-SUFFIX,volcfcdndvs.com
 DOMAIN-SUFFIX,vedcdnlb.com
+DOMAIN-SUFFIX,chinamobile.com
 DOMAIN-SUFFIX,cdnbuild.net
 DOMAIN-SUFFIX,wps.com
-DOMAIN-SUFFIX,chinamobile.com
+DOMAIN-SUFFIX,xiaomi.net
