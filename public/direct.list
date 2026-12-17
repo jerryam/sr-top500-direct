@@ -37,8 +37,8 @@ DOMAIN-SUFFIX,gnu.org
 DOMAIN-SUFFIX,ea.com
 DOMAIN-SUFFIX,dell.com
 DOMAIN-SUFFIX,un.org
-DOMAIN-SUFFIX,nasa.gov
 DOMAIN-SUFFIX,afternic.com
+DOMAIN-SUFFIX,nasa.gov
 DOMAIN-SUFFIX,globo.com
 DOMAIN-SUFFIX,plesk.com
 DOMAIN-SUFFIX,arxiv.org
@@ -63,6 +63,6 @@ DOMAIN-SUFFIX,douyincdn.com
 DOMAIN-SUFFIX,chinamobile.com
 DOMAIN-SUFFIX,volcfcdndvs.com
 DOMAIN-SUFFIX,vedcdnlb.com
-DOMAIN-SUFFIX,cdnbuild.net
 DOMAIN-SUFFIX,wps.com
+DOMAIN-SUFFIX,cdnbuild.net
 DOMAIN-SUFFIX,xiaomi.net
