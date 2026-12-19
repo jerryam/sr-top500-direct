@@ -1,5 +1,5 @@
-DOMAIN-SUFFIX,microsoft.com
 DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,microsoft.com
 DOMAIN-SUFFIX,mail.ru
 DOMAIN-SUFFIX,office.com
 DOMAIN-SUFFIX,live.com
@@ -37,9 +37,9 @@ DOMAIN-SUFFIX,gnu.org
 DOMAIN-SUFFIX,ea.com
 DOMAIN-SUFFIX,dell.com
 DOMAIN-SUFFIX,un.org
-DOMAIN-SUFFIX,afternic.com
 DOMAIN-SUFFIX,nasa.gov
 DOMAIN-SUFFIX,globo.com
+DOMAIN-SUFFIX,afternic.com
 DOMAIN-SUFFIX,plesk.com
 DOMAIN-SUFFIX,arxiv.org
 DOMAIN-SUFFIX,alibaba.com
@@ -57,12 +57,12 @@ DOMAIN-SUFFIX,hichina.com
 DOMAIN-SUFFIX,shifen.com
 DOMAIN-SUFFIX,aliyuncsslbintl.com
 DOMAIN-SUFFIX,alibabadns.com
-DOMAIN-SUFFIX,alidns.com
 DOMAIN-SUFFIX,myhuaweicloud.com
-DOMAIN-SUFFIX,douyincdn.com
+DOMAIN-SUFFIX,alidns.com
 DOMAIN-SUFFIX,chinamobile.com
+DOMAIN-SUFFIX,douyincdn.com
 DOMAIN-SUFFIX,volcfcdndvs.com
-DOMAIN-SUFFIX,vedcdnlb.com
 DOMAIN-SUFFIX,wps.com
 DOMAIN-SUFFIX,cdnbuild.net
+DOMAIN-SUFFIX,vedcdnlb.com
 DOMAIN-SUFFIX,xiaomi.net
