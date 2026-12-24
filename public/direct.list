@@ -43,10 +43,10 @@ DOMAIN-SUFFIX,afternic.com
 DOMAIN-SUFFIX,plesk.com
 DOMAIN-SUFFIX,arxiv.org
 DOMAIN-SUFFIX,alibaba.com
-DOMAIN-SUFFIX,aliexpress.com
 DOMAIN-SUFFIX,intel.com
-DOMAIN-SUFFIX,ietf.org
+DOMAIN-SUFFIX,aliexpress.com
 DOMAIN-SUFFIX,walmart.com
+DOMAIN-SUFFIX,ietf.org
 DOMAIN-SUFFIX,tbcache.com
 DOMAIN-SUFFIX,manulife-sinochem.com
 DOMAIN-SUFFIX,jomodns.com
@@ -60,8 +60,8 @@ DOMAIN-SUFFIX,shifen.com
 DOMAIN-SUFFIX,alibabadns.com
 DOMAIN-SUFFIX,chinamobile.com
 DOMAIN-SUFFIX,alidns.com
-DOMAIN-SUFFIX,douyincdn.com
 DOMAIN-SUFFIX,wps.com
+DOMAIN-SUFFIX,douyincdn.com
 DOMAIN-SUFFIX,volcfcdndvs.com
 DOMAIN-SUFFIX,cdnbuild.net
 DOMAIN-SUFFIX,vedcdnlb.com
