@@ -4,8 +4,8 @@ DOMAIN-SUFFIX,mail.ru
 DOMAIN-SUFFIX,office.com
 DOMAIN-SUFFIX,live.com
 DOMAIN-SUFFIX,nginx.org
-DOMAIN-SUFFIX,yandex.ru
 DOMAIN-SUFFIX,europa.eu
+DOMAIN-SUFFIX,yandex.ru
 DOMAIN-SUFFIX,msn.com
 DOMAIN-SUFFIX,samsung.com
 DOMAIN-SUFFIX,yandex.net
@@ -15,8 +15,8 @@ DOMAIN-SUFFIX,outlook.com
 DOMAIN-SUFFIX,ubuntu.com
 DOMAIN-SUFFIX,creativecommons.org
 DOMAIN-SUFFIX,w3.org
-DOMAIN-SUFFIX,paypal.com
 DOMAIN-SUFFIX,doi.org
+DOMAIN-SUFFIX,paypal.com
 DOMAIN-SUFFIX,example.com
 DOMAIN-SUFFIX,ebay.com
 DOMAIN-SUFFIX,oracle.com
